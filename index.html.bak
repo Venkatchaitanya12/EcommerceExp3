@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eCommerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>eCommerce Store</h1>
+  <button id="cartButton">🛒 Cart (0)</button>
+</header>
+
+<div class="container">
+  <!-- Product 1 -->
+  <div class="card product" data-id="1">
+    <img src="https://i.postimg.cc/XYsS4PPh/dress.jpg" alt="Elegant Dress">
+    <h3>Elegant Dress</h3>
+    <p>$120.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="card product" data-id="2">
+    <img src="https://i.postimg.cc/Gm1y9p3k/mobiles.jpg" alt="Fresh Vegetables">
+    <h3>Fresh Vegetables</h3>
+    <p>$25.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="card product" data-id="3">
+    <img src="https://i.postimg.cc/mrZ0fc6d/furniture.jpg" alt="Organic Fruits">
+    <h3>Organic Fruits</h3>
+    <p>$35.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+
+  <!-- Product 4 -->
+  <div class="card product" data-id="4">
+    <img src="https://i.postimg.cc/7Y7V5k9d/shoes.jpg" alt="Smart Mobile">
+    <h3>Smart Mobile</h3>
+    <p>$550.00</p>
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+</div>
+
+<!-- Cart Modal -->
+<div class="cart-modal hidden" id="cartModal">
+  <span class="close-btn">&times;</span>
+  <h2>Your Cart</h2>
+  <ul id="cartItems"></ul>
+  <p id="cartTotal">Total: $0</p>
+  <button id="clearCartBtn">Clear Cart</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
